@@ -1,3 +1,3 @@
-# userbrute
+# General
 
-Usage: python userbrute.py <target_ip> <username_file>
+Random repo
